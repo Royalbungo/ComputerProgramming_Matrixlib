@@ -9,6 +9,6 @@ float* determinant2x2(float* A);
 float* determinant3x3(float* A);
 float* adjoint3x3(float* A, int rows, int cols);
 float* invmatrix3x3(float* A, int rows, int cols);
-float* pseudoInverse(float* A, int rows, int cols);
+float* pseudoInverse3x3(float* A, int rows, int cols);
 
 #endif // MATRIX_H
